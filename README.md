@@ -11,7 +11,7 @@
 
 ## 🚀 About Me
 
-🎓 I’m a **4th-year Software Engineering student** at **Arba Minch University** passionate about building scalable software and impactful digital experiences.
+🎓 I’m a **5th-year Software Engineering student** at **Arba Minch University** passionate about building scalable software and impactful digital experiences.
 
 🧠 I completed a **4-month AI internship** at **INSA** *(Information Network Security Administration)*, contributing to:
 - 🧾 **Amharic RAG QA System for Legal Documents**
